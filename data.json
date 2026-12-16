@@ -544,7 +544,7 @@
       "GameType": "Regular",
       "H/A": "A",
       "Divisional": null,
-      "Result": null
+      "Result": "L"
     },
     {
       "Team": "ATL",
@@ -706,7 +706,7 @@
       "GameType": "Regular",
       "H/A": "H",
       "Divisional": null,
-      "Result": null
+      "Result": "L"
     },
     {
       "Team": "BAL",
@@ -868,7 +868,7 @@
       "GameType": "Regular",
       "H/A": "A",
       "Divisional": null,
-      "Result": null
+      "Result": "W"
     },
     {
       "Team": "BUF",
@@ -1030,7 +1030,7 @@
       "GameType": "Regular",
       "H/A": "H",
       "Divisional": "D",
-      "Result": null
+      "Result": "W"
     },
     {
       "Team": "CAR",
@@ -1192,7 +1192,7 @@
       "GameType": "Regular",
       "H/A": "A",
       "Divisional": null,
-      "Result": null
+      "Result": "W"
     },
     {
       "Team": "CHI",
@@ -1354,7 +1354,7 @@
       "GameType": "Regular",
       "H/A": "H",
       "Divisional": null,
-      "Result": null
+      "Result": "W"
     },
     {
       "Team": "CIN",
@@ -1516,7 +1516,7 @@
       "GameType": "Regular",
       "H/A": "H",
       "Divisional": null,
-      "Result": null
+      "Result": "W"
     },
     {
       "Team": "CLE",
@@ -1840,7 +1840,7 @@
       "GameType": "Regular",
       "H/A": "A",
       "Divisional": null,
-      "Result": null
+      "Result": "W"
     },
     {
       "Team": "DEN",
@@ -2002,7 +2002,7 @@
       "GameType": "Regular",
       "H/A": "H",
       "Divisional": null,
-      "Result": null
+      "Result": "W"
     },
     {
       "Team": "DET",
@@ -2164,7 +2164,7 @@
       "GameType": "Regular",
       "H/A": "H",
       "Divisional": null,
-      "Result": null
+      "Result": "L"
     },
     {
       "Team": "GB",
@@ -2326,7 +2326,7 @@
       "GameType": "Regular",
       "H/A": "A",
       "Divisional": null,
-      "Result": null
+      "Result": "L"
     },
     {
       "Team": "HOU",
@@ -2488,7 +2488,7 @@
       "GameType": "Regular",
       "H/A": "A",
       "Divisional": null,
-      "Result": null
+      "Result": "W"
     },
     {
       "Team": "IND",
@@ -2650,7 +2650,7 @@
       "GameType": "Regular",
       "H/A": "H",
       "Divisional": null,
-      "Result": null
+      "Result": "W"
     },
     {
       "Team": "JAX",
@@ -2812,7 +2812,7 @@
       "GameType": "Regular",
       "H/A": "A",
       "Divisional": null,
-      "Result": null
+      "Result": "L"
     },
     {
       "Team": "KC",
@@ -2974,7 +2974,7 @@
       "GameType": "Regular",
       "H/A": "H",
       "Divisional": "D",
-      "Result": null
+      "Result": "L"
     },
     {
       "Team": "LV",
@@ -3136,7 +3136,7 @@
       "GameType": "Regular",
       "H/A": "A",
       "Divisional": "D",
-      "Result": null
+      "Result": "W"
     },
     {
       "Team": "LAC",
@@ -3298,7 +3298,7 @@
       "GameType": "Regular",
       "H/A": "A",
       "Divisional": "D",
-      "Result": null
+      "Result": "L"
     },
     {
       "Team": "LA",
@@ -3460,7 +3460,7 @@
       "GameType": "Regular",
       "H/A": "H",
       "Divisional": null,
-      "Result": null
+      "Result": "L"
     },
     {
       "Team": "MIA",
@@ -3622,7 +3622,7 @@
       "GameType": "Regular",
       "H/A": "A",
       "Divisional": null,
-      "Result": null
+      "Result": "W"
     },
     {
       "Team": "MIN",
@@ -3784,7 +3784,7 @@
       "GameType": "Regular",
       "H/A": "H",
       "Divisional": null,
-      "Result": null
+      "Result": "L"
     },
     {
       "Team": "NE",
@@ -3946,7 +3946,7 @@
       "GameType": "Regular",
       "H/A": "A",
       "Divisional": "D",
-      "Result": null
+      "Result": "L"
     },
     {
       "Team": "NO",
@@ -4108,7 +4108,7 @@
       "GameType": "Regular",
       "H/A": "A",
       "Divisional": null,
-      "Result": null
+      "Result": "L"
     },
     {
       "Team": "NYG",
@@ -4270,7 +4270,7 @@
       "GameType": "Regular",
       "H/A": "H",
       "Divisional": null,
-      "Result": null
+      "Result": "L"
     },
     {
       "Team": "NYJ",
@@ -4432,7 +4432,7 @@
       "GameType": "Regular",
       "H/A": "H",
       "Divisional": null,
-      "Result": null
+      "Result": "L"
     },
     {
       "Team": "PHI",
@@ -4594,7 +4594,7 @@
       "GameType": "Regular",
       "H/A": "A",
       "Divisional": null,
-      "Result": null
+      "Result": "L"
     },
     {
       "Team": "PIT",
@@ -4756,7 +4756,7 @@
       "GameType": "Regular",
       "H/A": "H",
       "Divisional": "D",
-      "Result": null
+      "Result": "W"
     },
     {
       "Team": "SF",
@@ -4918,7 +4918,7 @@
       "GameType": "Regular",
       "H/A": "H",
       "Divisional": null,
-      "Result": null
+      "Result": "W"
     },
     {
       "Team": "SEA",
@@ -5080,7 +5080,7 @@
       "GameType": "Regular",
       "H/A": "A",
       "Divisional": null,
-      "Result": null
+      "Result": "W"
     },
     {
       "Team": "TB",
@@ -5242,7 +5242,7 @@
       "GameType": "Regular",
       "H/A": "A",
       "Divisional": null,
-      "Result": null
+      "Result": "L"
     },
     {
       "Team": "TEN",
@@ -5404,7 +5404,7 @@
       "GameType": "Regular",
       "H/A": "H",
       "Divisional": null,
-      "Result": null
+      "Result": "W"
     },
     {
       "Team": "WAS",
@@ -9603,6 +9603,326 @@
       "Rating": 42.0568516131939,
       "WinPct": 0.4583333333333333,
       "DVOA": -0.025
+    },
+    {
+      "Team": "ARI",
+      "Week": 14,
+      "NetEPA": -0.1472639413261054,
+      "NetWEPA": -0.054589001707850096,
+      "PointsDif": -10.846153846153847,
+      "Rating": 27.1986442422481,
+      "WinPct": 0.3076923076923077,
+      "DVOA": -0.146
+    },
+    {
+      "Team": "ATL",
+      "Week": 14,
+      "NetEPA": -0.10762795388145979,
+      "NetWEPA": -0.0673559934968463,
+      "PointsDif": -7.153846153846154,
+      "Rating": 32.4446645630967,
+      "WinPct": 0.23076923076923078,
+      "DVOA": -0.165
+    },
+    {
+      "Team": "BAL",
+      "Week": 14,
+      "NetEPA": -0.031722856201886765,
+      "NetWEPA": 0.08074503141049849,
+      "PointsDif": -4.3076923076923075,
+      "Rating": 42.8143724835713,
+      "WinPct": 0.3076923076923077,
+      "DVOA": -0.073
+    },
+    {
+      "Team": "BUF",
+      "Week": 14,
+      "NetEPA": 0.09745284277627919,
+      "NetWEPA": 0.16790656399312298,
+      "PointsDif": 8.384615384615385,
+      "Rating": 70.7083858470417,
+      "WinPct": 0.8461538461538461,
+      "DVOA": 0.217
+    },
+    {
+      "Team": "CAR",
+      "Week": 14,
+      "NetEPA": 0.019853278133276704,
+      "NetWEPA": 0.08295382244174179,
+      "PointsDif": 0.5384615384615384,
+      "Rating": 47.0260099903093,
+      "WinPct": 0.5384615384615384,
+      "DVOA": 0.045
+    },
+    {
+      "Team": "CHI",
+      "Week": 14,
+      "NetEPA": 0.0861496238509001,
+      "NetWEPA": 0.11677451985887481,
+      "PointsDif": 7.153846153846154,
+      "Rating": 71.4886823940429,
+      "WinPct": 0.8461538461538461,
+      "DVOA": 0.17
+    },
+    {
+      "Team": "CIN",
+      "Week": 14,
+      "NetEPA": 0.10133692167406186,
+      "NetWEPA": 0.19667132923418143,
+      "PointsDif": 6.615384615384615,
+      "Rating": 67.7049993011849,
+      "WinPct": 0.6923076923076923,
+      "DVOA": 0.211
+    },
+    {
+      "Team": "CLE",
+      "Week": 14,
+      "NetEPA": 0.0083862131167871,
+      "NetWEPA": 0.06036734765570364,
+      "PointsDif": -0.3076923076923077,
+      "Rating": 46.5116248846546,
+      "WinPct": 0.6153846153846154,
+      "DVOA": -0.073
+    },
+    {
+      "Team": "DAL",
+      "Week": 14,
+      "NetEPA": -0.010134270779837001,
+      "NetWEPA": 0.10432871920167329,
+      "PointsDif": -0.15384615384615385,
+      "Rating": 51.4099521782931,
+      "WinPct": 0.38461538461538464,
+      "DVOA": -0.002
+    },
+    {
+      "Team": "DEN",
+      "Week": 14,
+      "NetEPA": 0.0315561232644914,
+      "NetWEPA": 0.06702304825996676,
+      "PointsDif": 2.8461538461538463,
+      "Rating": 59.9283984045906,
+      "WinPct": 0.7692307692307693,
+      "DVOA": 0.153
+    },
+    {
+      "Team": "DET",
+      "Week": 14,
+      "NetEPA": 0.06822028504487751,
+      "NetWEPA": 0.16272562832538862,
+      "PointsDif": 6.076923076923077,
+      "Rating": 62.354283525011,
+      "WinPct": 0.7692307692307693,
+      "DVOA": 0.15
+    },
+    {
+      "Team": "GB",
+      "Week": 14,
+      "NetEPA": 0.02747421066743101,
+      "NetWEPA": 0.12639736908644558,
+      "PointsDif": 0.15384615384615385,
+      "Rating": 62.6488346583279,
+      "WinPct": 0.5384615384615384,
+      "DVOA": 0.081
+    },
+    {
+      "Team": "HOU",
+      "Week": 14,
+      "NetEPA": 0.03683286783319349,
+      "NetWEPA": 0.0872791408253011,
+      "PointsDif": 2.6153846153846154,
+      "Rating": 55.7090007700403,
+      "WinPct": 0.38461538461538464,
+      "DVOA": 0.034
+    },
+    {
+      "Team": "IND",
+      "Week": 14,
+      "NetEPA": -0.098246565170646,
+      "NetWEPA": -0.0534881073080371,
+      "PointsDif": -4.846153846153846,
+      "Rating": 29.3039304714589,
+      "WinPct": 0.3076923076923077,
+      "DVOA": -0.232
+    },
+    {
+      "Team": "JAX",
+      "Week": 14,
+      "NetEPA": 0.1500390921869652,
+      "NetWEPA": 0.1699821342848145,
+      "PointsDif": 10.538461538461538,
+      "Rating": 65.6089369314907,
+      "WinPct": 0.6923076923076923,
+      "DVOA": 0.192
+    },
+    {
+      "Team": "KC",
+      "Week": 14,
+      "NetEPA": 0.1722222849623855,
+      "NetWEPA": 0.17278928070297458,
+      "PointsDif": 7.846153846153846,
+      "Rating": 71.5068176337448,
+      "WinPct": 0.6923076923076923,
+      "DVOA": 0.171
+    },
+    {
+      "Team": "LV",
+      "Week": 14,
+      "NetEPA": -0.09750766640969159,
+      "NetWEPA": -0.006224607064811198,
+      "PointsDif": -5.538461538461538,
+      "Rating": 33.0136519495894,
+      "WinPct": 0.38461538461538464,
+      "DVOA": -0.187
+    },
+    {
+      "Team": "LAC",
+      "Week": 14,
+      "NetEPA": -0.1405037473094298,
+      "NetWEPA": -0.062147783464111,
+      "PointsDif": -8.307692307692308,
+      "Rating": 32.02189504032,
+      "WinPct": 0.15384615384615385,
+      "DVOA": -0.289
+    },
+    {
+      "Team": "LA",
+      "Week": 14,
+      "NetEPA": 0.1067342856284257,
+      "NetWEPA": 0.1394388906111901,
+      "PointsDif": 4,
+      "Rating": 65.4592052841515,
+      "WinPct": 0.5384615384615384,
+      "DVOA": 0.18
+    },
+    {
+      "Team": "MIA",
+      "Week": 14,
+      "NetEPA": -0.1430896315723793,
+      "NetWEPA": -0.06907695100111311,
+      "PointsDif": -10.846153846153847,
+      "Rating": 21.0437810479916,
+      "WinPct": 0.07692307692307693,
+      "DVOA": -0.352
+    },
+    {
+      "Team": "MIN",
+      "Week": 14,
+      "NetEPA": 0.030490906246972795,
+      "NetWEPA": 0.0305047030964714,
+      "PointsDif": 4.076923076923077,
+      "Rating": 65.1317013009415,
+      "WinPct": 0.7692307692307693,
+      "DVOA": 0.128
+    },
+    {
+      "Team": "NE",
+      "Week": 14,
+      "NetEPA": 0.009254286113350899,
+      "NetWEPA": 0.11297101663145229,
+      "PointsDif": 0.38461538461538464,
+      "Rating": 43.0264692243075,
+      "WinPct": 0.5384615384615384,
+      "DVOA": 0.038
+    },
+    {
+      "Team": "NO",
+      "Week": 14,
+      "NetEPA": -0.0985999035513289,
+      "NetWEPA": -0.0007120516786479,
+      "PointsDif": -6.3076923076923075,
+      "Rating": 32.9121009942707,
+      "WinPct": 0.23076923076923078,
+      "DVOA": -0.272
+    },
+    {
+      "Team": "NYG",
+      "Week": 14,
+      "NetEPA": -0.0202580048575232,
+      "NetWEPA": 0.0552436487404591,
+      "PointsDif": -1.6923076923076923,
+      "Rating": 47.4020806000998,
+      "WinPct": 0.5769230769230769,
+      "DVOA": -0.144
+    },
+    {
+      "Team": "NYJ",
+      "Week": 14,
+      "NetEPA": -0.05817438651708487,
+      "NetWEPA": 0.0128744502196005,
+      "PointsDif": -3.6923076923076925,
+      "Rating": 43.2670903829952,
+      "WinPct": 0.3076923076923077,
+      "DVOA": -0.064
+    },
+    {
+      "Team": "PHI",
+      "Week": 14,
+      "NetEPA": -0.14884313010207628,
+      "NetWEPA": -0.06857133951805619,
+      "PointsDif": -7.461538461538462,
+      "Rating": 27.726117048596,
+      "WinPct": 0.3076923076923077,
+      "DVOA": -0.24
+    },
+    {
+      "Team": "PIT",
+      "Week": 14,
+      "NetEPA": 0.007144399328767294,
+      "NetWEPA": 0.004599081102572901,
+      "PointsDif": 1.5384615384615385,
+      "Rating": 46.7749706989786,
+      "WinPct": 0.6153846153846154,
+      "DVOA": 0.026
+    },
+    {
+      "Team": "SF",
+      "Week": 14,
+      "NetEPA": 0.2073695585004679,
+      "NetWEPA": 0.2849757819315522,
+      "PointsDif": 10.615384615384615,
+      "Rating": 79.1102194160669,
+      "WinPct": 0.9230769230769231,
+      "DVOA": 0.418
+    },
+    {
+      "Team": "SEA",
+      "Week": 14,
+      "NetEPA": 0.087906063344873,
+      "NetWEPA": 0.13289220688290332,
+      "PointsDif": 7.615384615384615,
+      "Rating": 73.5347074419056,
+      "WinPct": 0.6153846153846154,
+      "DVOA": 0.266
+    },
+    {
+      "Team": "TB",
+      "Week": 14,
+      "NetEPA": 0.0133554733331495,
+      "NetWEPA": 0.02627065470044685,
+      "PointsDif": 0.38461538461538464,
+      "Rating": 49.9900571404738,
+      "WinPct": 0.38461538461538464,
+      "DVOA": 0.026
+    },
+    {
+      "Team": "TEN",
+      "Week": 14,
+      "NetEPA": -0.12890064016558261,
+      "NetWEPA": -0.0243116663143945,
+      "PointsDif": -8.461538461538462,
+      "Rating": 27.3563751965827,
+      "WinPct": 0.15384615384615385,
+      "DVOA": -0.304
+    },
+    {
+      "Team": "WAS",
+      "Week": 14,
+      "NetEPA": -0.01998308782815352,
+      "NetWEPA": 0.030003489948786204,
+      "PointsDif": -1.4615384615384615,
+      "Rating": 48.1849996784826,
+      "WinPct": 0.5,
+      "DVOA": 0.005
     }
   ]
 }
